@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+.venv_gpu/
+venv/
+env/
+ENV/
+
+# Frontend build output
+firstsub/frontend/dist/
+firstsub/frontend/node_modules/
+
+# Generated crystal pipeline artifacts
+firstsub/cache/
+firstsub/runs/
+firstsub/generated_*.cif
+firstsub/generated_*.png
+firstsub/generated_metadata.json
+firstsub/invalid_structures.log
+firstsub/valid_structures.cif
+firstsub/smoke_generated/
+firstsub/refine_smoke_generated/
+firstsub/refine_smoke_generated_validated/
+
+# Uploaded or temporary data
+firstsub/backend/uploads/
+*.log
